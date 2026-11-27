@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam Imperato</title>
+<meta name="description" content="Sam Imperato: MSc astrophysics student at Queen Mary University of London, working on relativistic effects in large-scale structure. Former planetarium astronomer at the Royal Observatory Greenwich.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1f3f7;--ink:#172033;--soft:#56627a;--rule:#cfd5e1;--link:#2849b8;--night:#0e1730;--star:#e9edf9;--glow:#9fb4ee}
+@media (prefers-color-scheme:dark){:root{--bg:#0a1122;--ink:#e6eaf5;--soft:#9aa6c0;--rule:#27314d;--link:#9fb4ee}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.7 "Newsreader",Georgia,serif}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--glow);outline-offset:3px;border-radius:2px}
+.wrap{max-width:44rem;margin:0 auto;padding:0 1.5rem}
+nav{position:sticky;top:0;z-index:5;background:var(--night);border-bottom:1px solid #26335a}
+nav .wrap{max-width:62rem;display:flex;gap:1.5rem;flex-wrap:wrap;padding-top:.7rem;padding-bottom:.7rem;font:.95rem/1.2 system-ui,sans-serif}
+nav a{color:var(--star);text-decoration:none;opacity:.8}
+nav a:hover{opacity:1;text-decoration:underline}
+nav a.me{font-weight:600;margin-right:auto;opacity:1}
+header{background:var(--night);color:var(--star);overflow:hidden}
+header .grid{max-width:62rem;margin:0 auto;padding:4rem 1.5rem 4.5rem;display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;align-items:center}
+h1{font-size:clamp(2.8rem,7vw,4.6rem);line-height:1;font-weight:600;letter-spacing:-.02em;margin:0 0 1.2rem}
+header p{font-size:1.3rem;line-height:1.55;margin:0 0 1.5rem;color:#d3daee}
+.links{display:flex;gap:1.4rem;flex-wrap:wrap;font:1rem system-ui,sans-serif}
+.links a{color:var(--star);text-decoration-color:var(--glow)}
+.dome{width:100%;max-width:26rem;justify-self:center;color:var(--glow)}
+.dome svg{display:block;width:100%;height:auto;animation:turn 240s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+section{padding:3.2rem 0 .5rem}
+section+section{border-top:1px solid var(--rule)}
+h2{font-size:1.9rem;line-height:1.2;font-weight:600;margin:0 0 1rem;letter-spacing:-.01em}
+h3{font-size:1.15rem;margin:1.8rem 0 .2rem;font-weight:600}
+p{margin:0 0 1rem}
+.note{color:var(--soft);font-size:1rem}
+.past{list-style:none;padding:0;margin:1rem 0 0}
+.past li{display:grid;grid-template-columns:9.5rem 1fr;gap:1rem;padding:.8rem 0;border-top:1px solid var(--rule)}
+.past b{font-weight:600;color:var(--soft)}
+.band{background:var(--night);color:var(--star);margin-top:3rem;padding:3.2rem 0 3.4rem;border-top:0}
+.band h2{color:#fff}
+.band a{color:var(--glow)}
+.band p{color:#d3daee}
+.band .note{color:#9fb0d8}
+footer{padding:3rem 0 4rem;color:var(--soft);font-size:.95rem;border-top:1px solid var(--rule);margin-top:3rem}
+@media (max-width:720px){header .grid{grid-template-columns:1fr;padding-top:2.5rem}.dome{max-width:15rem;order:-1;justify-self:start}.past li{grid-template-columns:1fr;gap:.1rem}}
+@media (prefers-reduced-motion:reduce){.dome svg{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="me" href="#top">Sam Imperato</a>
+  <a href="#research">Research</a>
+  <a href="#planetarium">Planetarium</a>
+  <a href="#publications">Publications</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<header id="top"><div class="grid">
+  <div>
+    <h1>Sam Imperato</h1>
+    <p>I’m an MSc student in astrophysics at Queen Mary University of London, working in cosmology on how relativistic effects show up in the large-scale structure of the Universe. Before that, I spent two years as a planetarium astronomer at the Royal Observatory Greenwich.</p>
+    <div class="links">
+      <a href="cv.pdf">CV (PDF)</a>
+      <a href="https://github.com/samimperato">GitHub</a>
+      <a href="https://linkedin.com/in/sam-imperato">LinkedIn</a>
+      <a href="mailto:imperatosam@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="dome" aria-hidden="true">
+    <svg viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width="1">
+      <circle cx="200" cy="200" r="190" opacity=".55"/><circle cx="200" cy="200" r="140" opacity=".3"/>
+      <circle cx="200" cy="200" r="90" opacity=".3"/><circle cx="200" cy="200" r="40" opacity=".3"/>
+      <path d="M200 10V390M10 200H390M66 66L334 334M334 66L66 334" opacity=".18"/>
+      <ellipse cx="200" cy="200" rx="190" ry="84" transform="rotate(-23 200 200)" stroke-dasharray="3 6" opacity=".6"/>
+      <g fill="#e9edf9" stroke="none"><circle cx="268" cy="96" r="3"/><circle cx="130" cy="148" r="2.2"/><circle cx="302" cy="240" r="2.6"/><circle cx="96" cy="262" r="3.2"/><circle cx="214" cy="318" r="2"/><circle cx="188" cy="62" r="2.4"/><circle cx="330" cy="150" r="1.8"/><circle cx="150" cy="338" r="1.8"/><circle cx="62" cy="180" r="1.8"/></g>
+    </svg>
+  </div>
+</div></header>
+
+<main>
+<div class="wrap">
+
+<section id="research">
+  <h2>Research</h2>
+  <h3>Relativistic effects in large-scale structure</h3>
+  <p class="note">MSc thesis with Prof. Chris Clarkson, Astronomy Unit, QMUL. Work in progress.</p>
+  <p>Galaxy surveys map the Universe through redshifts, and redshifts carry more than cosmic expansion: relativistic effects, starting with the Doppler effect from galaxy motion, subtly change where galaxies appear to sit. My thesis asks whether field-level inference can pick out these effects.</p>
+  <p>Rather than compressing a survey into summary statistics such as the power spectrum, field-level inference works with the full density field. I use a simplified version with an explicit likelihood and fixed initial phases, built on ray-traced lightcone simulations (RayGal), and fit one parameter that scales the strength of the relativistic signal. I validate the pipeline against catalogue velocities and the Kaiser limit, then compare it with conventional multipole estimators.</p>
+
+  <h3>Earlier research</h3>
+  <ul class="past">
+    <li><b>White dwarfs</b><span>Asteroseismology of white dwarfs in Prof. JJ Hermes’s group at Boston University, where I also worked as a teaching fellow (2022–23).</span></li>
+    <li><b>Black hole kicks</b><span>Reconstructed the evolutionary history of low-mass X-ray binaries in Prof. Vicky Kalogera’s group at Northwestern (CIERA) to constrain the natal kicks given to black holes. The study led to the 2023 paper below.</span></li>
+    <li><b>Gravitational waves</b><span>Tested a follow-up method for continuous gravitational-wave candidates at Sapienza University of Rome in Summer 2021 (International REU). <a href="http://www.phys.ufl.edu/ireu/IREU2021/pdf_reports/SamImperato_Roma_IREU2021.pdf">Read the report</a>. I am also a co-author on four LIGO–Virgo collaboration papers from 2020–2021.</span></li>
+  </ul>
+</section>
+
+</div>
+
+<section id="planetarium" class="band">
+<div class="wrap">
+  <h2>Planetarium</h2>
+  <p class="note">Planetarium astronomer, Royal Observatory Greenwich, December 2023 to August 2025</p>
+  <p>For two years I wrote and presented live planetarium shows for a wide range of audiences. The dome is the best classroom I know for astronomy: when people can sit inside the sky, ideas like the scale of the Galaxy or the life of a star stop being abstract.</p>
+  <p>I built the visuals myself with planetarium software and Blender, working from real data so that what the audience sees is scientifically accurate as well as immersive. Presenting live taught me to explain current research without jargon, read a room, and answer questions I had never prepared for. I bring the same habits to writing and talks about my own research.</p>
+  <!-- Add specifics here: show titles, audiences (schools, families, adults, special events), a photo of the dome or a still from one of your visualisations, and links to anything public. -->
+</div>
+</section>
+
+<div class="wrap">
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p>Kimball, C., <b>Imperato, S.</b>, et al. 2023, <i>The Astrophysical Journal Letters</i>, 952, L34. A study of the black hole X-ray binary MAXI J1305-704. <a href="https://ui.adsabs.harvard.edu/abs/2023ApJ...952L..34K/abstract">ADS</a></p>
+  <p>Co-author on four LIGO–Virgo collaboration papers, 2020–2021.</p>
+  <!-- Add links to the four LIGO-Virgo papers (arXiv or ADS) here. -->
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <h3>Predicting quasar redshifts with a 1D CNN</h3>
+  <p class="note">Deep learning course project, QMUL</p>
+  <p>A one-dimensional convolutional neural network (TensorFlow) trained on 20,000 DESI DR1 quasar spectra from SPARCL to predict redshift. On 2,000 held-out spectra it reaches an RMSE of 0.189 and a correlation of 0.969, with 91.4% of predictions within 0.1 of the true redshift. It also classifies quasars above z = 2.1 with 97.9% accuracy. It fails on noisy, featureless spectra, where predictions regress toward the mean, and high-redshift quasars are underrepresented in the training data.</p>
+  <h3>Computational physics and machine learning</h3>
+  <p>Undergraduate projects included modelling asteroid orbits perturbed by Jupiter, classifying astronomical objects from telescope data, and predicting superconductor critical temperatures. More code is on <a href="https://github.com/samimperato">GitHub</a>.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>The best way to reach me is by <a href="mailto:imperatosam@gmail.com">email</a>. You can also find me on <a href="https://github.com/samimperato">GitHub</a> and <a href="https://linkedin.com/in/sam-imperato">LinkedIn</a>.</p>
+</section>
+
+<footer>Last updated November 2026.</footer>
+
+</div>
+</main>
+</body>
+</html>

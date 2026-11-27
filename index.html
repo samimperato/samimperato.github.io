@@ -46,6 +46,13 @@ p{margin:0 0 1rem}
 .band p{color:#d3daee}
 .band .note{color:#9fb0d8}
 footer{padding:3rem 0 4rem;color:var(--soft);font-size:.95rem;border-top:1px solid var(--rule);margin-top:3rem}
+.dome-video{margin:2rem 0 1rem;text-align:center}
+.dome-video .disc{width:min(100%,28rem);aspect-ratio:1;margin:0 auto;border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 1px #26335a,0 0 60px rgba(120,150,255,.18);cursor:pointer}
+.dome-video video{display:block;width:100%;height:100%;object-fit:cover}
+.dome-video button{margin-top:1.1rem;font:1rem system-ui,sans-serif;color:var(--star);background:transparent;border:1px solid var(--glow);border-radius:999px;padding:.45rem 1.2rem;cursor:pointer}
+.dome-video button:hover{background:#1a2650}
+.dome-video button:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+.dome-video figcaption{max-width:34rem;margin:1rem auto 0;text-align:left;font-size:1rem;line-height:1.55;color:#9fb0d8}
 @media (max-width:720px){header .grid{grid-template-columns:1fr;padding-top:2.5rem}.dome{max-width:15rem;order:-1;justify-self:start}.past li{grid-template-columns:1fr;gap:.1rem}}
 @media (prefers-reduced-motion:reduce){.dome svg{animation:none}html{scroll-behavior:auto}}
 </style>
@@ -109,6 +116,11 @@ footer{padding:3rem 0 4rem;color:var(--soft);font-size:.95rem;border-top:1px sol
   <p class="note">Planetarium astronomer, Royal Observatory Greenwich, December 2023 to August 2025</p>
   <p>For two years I wrote and presented live planetarium shows for a wide range of audiences. The dome is the best classroom I know for astronomy: when people can sit inside the sky, ideas like the scale of the Galaxy or the life of a star stop being abstract.</p>
   <p>I built the visuals myself with planetarium software and Blender, working from real data so that what the audience sees is scientifically accurate as well as immersive. Presenting live taught me to explain current research without jargon, read a room, and answer questions I had never prepared for. I bring the same habits to writing and talks about my own research.</p>
+  <figure class="dome-video">
+    <div class="disc"><video id="dv" poster="media/fulldome-poster.jpg" playsinline preload="metadata"><source src="media/fulldome.mp4" type="video/mp4"></video></div>
+    <button id="dvb" type="button">Play animation</button>
+    <figcaption>A fulldome animation from my planetarium work. It is made for projection onto a dome, so it looks distorted when shown flat: the circle is the whole sky, with the point overhead at the centre and the horizon at the rim.</figcaption>
+  </figure>
   <!-- Add specifics here: show titles, audiences (schools, families, adults, special events), a photo of the dome or a still from one of your visualisations, and links to anything public. -->
 </div>
 </section>
@@ -140,5 +152,13 @@ footer{padding:3rem 0 4rem;color:var(--soft);font-size:.95rem;border-top:1px sol
 
 </div>
 </main>
+<script>
+(function(){var v=document.getElementById('dv'),b=document.getElementById('dvb');if(!v||!b)return;
+function t(){v.paused?v.play():v.pause()}
+b.addEventListener('click',t);v.parentNode.addEventListener('click',t);
+v.addEventListener('play',function(){b.textContent='Pause'});
+v.addEventListener('pause',function(){b.textContent='Play animation'});
+v.addEventListener('ended',function(){b.textContent='Play again'});})();
+</script>
 </body>
 </html>
