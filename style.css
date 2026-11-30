@@ -479,11 +479,14 @@ footer {
     overflow: hidden;
 }
 
-.visualisation-media.square img {
+.visualisation-media.square img,
+.visualisation-media.square video {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
 }
+
 .visualisation-project {
     display: flex;
     flex-direction: column;

@@ -158,20 +158,26 @@
             <div class="visualisation-grid">
                 <article class="visualisation-project">
                     <div class="visualisation-media square">
-                        <img src="images/cosmic-web.png"
-                             alt="Projected density field of the cosmic web from RayGalGroupSims"
-                             loading="lazy">
+                        <video autoplay loop muted playsinline
+                               controls preload="metadata"
+                               aria-label="Animation of redshift distortions in the cosmic web">
+                            <source src="media/transformation.mp4"
+                                    type="video/mp4">
+                        </video>
                     </div>
-        
-                    <p class="project-meta">2026 · Python / Blender</p>
-                    <h3>The cosmic web</h3>
+                
+                    <p class="project-meta">2026 · Python / OpenVDB / Blender</p>
+                    <h3>Relativistic distortions of the cosmic web</h3>
                     <p>
-                        A three-dimensional volumetric visualisation
-                        of large-scale structure using halo catalogues
-                        from the RayGalGroupSims cosmological simulation.
+                        A volumetric visualisation of redshift distortions
+                        in large-scale structure using particle data from
+                        the RayGalGroupSims cosmological simulation.
+                        The comoving density field is shown in cyan,
+                        while the red field gradually transitions from
+                        comoving to relativistic redshift coordinates.
+                        Overlapping structures appear white.
                     </p>
                 </article>
-        
                 <article class="visualisation-project">
                     <div class="visualisation-media fulldome">
                         <video id="fulldome-video"
@@ -187,7 +193,7 @@
                         </button>
                     </div>
         
-                    <p class="project-meta">Blender · Planetarium</p>
+                    <p class="project-meta">2025 · Blender</p>
                     <h3>Cygnus X-1</h3>
                     <p>
                         A 3D visualisation of mass transfer from a
